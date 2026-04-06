@@ -1,0 +1,63 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\PR11.x\\PR11.3\\PR113A\\PR113A\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F02AACD3-48BF-CE9A-D48C-341F0D12C5AD}|..\\PR113AUNITTEST\\PR113AUNITTEST.vcxproj|E:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\PR11.x\\PR11.3\\PR113A\\PR113AUNITTEST\\PR113AUNITTEST.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{167EABC0-616D-4FD1-98CD-53C6B97C0B35}|PR113A.vcxproj|E:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\PR11.x\\PR11.3\\PR113A\\PR113A\\PR113A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{167EABC0-616D-4FD1-98CD-53C6B97C0B35}|PR113A.vcxproj|solutionrelative:PR113A.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PR113AUNITTEST.cpp",
+              "DocumentMoniker": "E:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\PR11.x\\PR11.3\\PR113A\\PR113AUNITTEST\\PR113AUNITTEST.cpp",
+              "RelativeDocumentMoniker": "..\\PR113AUNITTEST\\PR113AUNITTEST.cpp",
+              "ToolTip": "E:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\PR11.x\\PR11.3\\PR113A\\PR113AUNITTEST\\PR113AUNITTEST.cpp",
+              "RelativeToolTip": "..\\PR113AUNITTEST\\PR113AUNITTEST.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-05T22:07:02.252Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PR113A.cpp",
+              "DocumentMoniker": "E:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\PR11.x\\PR11.3\\PR113A\\PR113A\\PR113A.cpp",
+              "RelativeDocumentMoniker": "PR113A.cpp",
+              "ToolTip": "E:\\\u0414\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0438\\\u043D\u0430\u0432\u0447\u0430\u043D\u043D\u044F\\PR11.x\\PR11.3\\PR113A\\PR113A\\PR113A.cpp",
+              "RelativeToolTip": "PR113A.cpp",
+              "ViewState": "AgIAAKQBAAAAAAAAAAAAAK0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-04-05T21:14:31.084Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 42,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
